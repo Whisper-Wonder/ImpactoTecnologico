@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "nombre": "Paul Chicaiza",
+    "edad": 25,
+    "sector": "Urbano",
+    "ocupacion": "Estudiante",
+    "respuestas": {
+      "acceso_internet": 3,
+      "acceso_dispositivo": 4,
+      "hab_ofimatica": 4,
+      "hab_busqueda": 4,
+      "uso_tramites": 4,
+      "uso_educacion": 3,
+      "seg_claves": 4,
+      "seg_fraude": 4
+    },
+    "indice": 92.2,
+    "nivel": "Alto",
+    "fecha": "2026-12-11"
+  }
+]
